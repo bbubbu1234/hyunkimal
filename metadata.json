@@ -1,0 +1,6 @@
+{
+  "name": "무료배송.결제 금액 계산기(B형)",
+  "description": "상품정가, 할인금액, 무료배송 기준을 입력하여 결제금액과 무료배송 판정 및 부족 금액을 계산하는 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
